@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- build: Update the vendored Lua modules to 2.14.0 and the schema module to 2.4.0.
+
 ## 0.6.1 (2026-11-28)
 
 - fix: Set the resolved attributes through `pandoc.Attr`, so Quarto 2 accepts them and the order stays the same.
