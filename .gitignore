@@ -15,3 +15,5 @@ docs/api/*.qmd
 /.luarc.json
 /.quarto/
 **/*.quarto_ipynb
+
+!/docs/_extensions/**/*.typ
