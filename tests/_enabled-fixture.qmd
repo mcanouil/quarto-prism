@@ -1,0 +1,10 @@
+---
+title: "enabled fixture"
+format: html
+filters:
+  - prism
+---
+
+::: {html:style="color: firebrick;" revealjs:style="color: deepskyblue;"}
+Prefixed attributes.
+:::

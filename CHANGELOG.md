@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` switch to turn the extension off on a page.
+
 ## 0.6.2 (2026-11-28)
 
 - build: Update the vendored Lua modules to 2.14.0 and the schema module to 2.4.0.
