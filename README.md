@@ -18,6 +18,18 @@ quarto add mcanouil/quarto-prism@0.6.2
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.prism` in the front matter of a page.
+The extension then leaves that page as it is.
+Prefixed attributes stay as you wrote them.
+
+```yaml
+extensions:
+  prism:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-prism/>: every prefix, the `slide` group alias, the `default` fallback, the precedence between them, and the same source rendered to two formats side by side.
