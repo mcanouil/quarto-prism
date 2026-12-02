@@ -12,7 +12,7 @@ The name is the metaphor: one source splits into format-specific outputs.
 ## Installation
 
 ```bash
-quarto add mcanouil/quarto-prism@0.6.2
+quarto add mcanouil/quarto-prism@0.7.0
 ```
 
 This will install the extension under the `_extensions` subdirectory.
