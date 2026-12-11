@@ -1,0 +1,65 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-prism"
+inputs:
+  - _samples
+  - ../_extensions/prism
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: prism-html-light
+    source: _output/prism-html.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: prism-html-dark
+    source: _output/prism-html.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: prism-html-elements
+    source: _output/prism-html.html
+    kind: html
+    target: "#elements"
+    viewport: {width: 1280, height: 800}
+  - name: prism-revealjs-1
+    source: _output/prism-revealjs.html
+    kind: revealjs
+    target: "#/one-source"
+    viewport: {width: 1280, height: 720}
+  - name: prism-revealjs-2
+    source: _output/prism-revealjs.html
+    kind: revealjs
+    target: "#/defaults-and-aliases"
+    viewport: {width: 1280, height: 720}
+  - name: prism-revealjs-3
+    source: _output/prism-revealjs.html
+    kind: revealjs
+    target: "#/other-elements"
+    viewport: {width: 1280, height: 720}
+  - name: prism-typst-1
+    source: _output/prism-typst.pdf
+    kind: pdf
+    target: "1"
+  - name: prism-typst-2
+    source: _output/prism-typst.pdf
+    kind: pdf
+    target: "2"
+  - name: prism-typst-3
+    source: _output/prism-typst.pdf
+    kind: pdf
+    target: "3"
+  - name: prism-docx-1
+    source: _output/prism-docx.docx
+    kind: docx
+    target: "1"
+  - name: prism-docx-2
+    source: _output/prism-docx.docx
+    kind: docx
+    target: "2"
+  - name: prism-docx-3
+    source: _output/prism-docx.docx
+    kind: docx
+    target: "3"
