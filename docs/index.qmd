@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -57,6 +58,63 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+:::
+
+## See it in each format
+
+One source file carries a format-prefixed attribute on each block, and the same file is rendered four times.
+Each output keeps only the attribute written for its own format, so the colours differ.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=3}
+
+![Light scheme](assets/gallery/prism-html-light.png){group="html" fig-alt="The HTML page in the light scheme, with the paragraph in firebrick red." width="1280" height="800" loading="lazy"}
+
+![Dark scheme](assets/gallery/prism-html-dark.png){group="html" fig-alt="The same HTML page in the dark scheme, with the paragraph in firebrick red." width="1280" height="800" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-html-elements.png){group="html" fig-alt="The HTML span highlighted in gold and the heading in teal." width="800" height="115" loading="lazy"}
+
+:::
+
+## Reveal.js
+
+::: {layout-ncol=3}
+
+![One attribute, four values](assets/gallery/prism-revealjs-1.png){group="revealjs" fig-alt="A slide where the paragraph is deep sky blue." width="1280" height="720" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-revealjs-2.png){group="revealjs" fig-alt="A slide where the paragraph is teal and larger through the slide alias." width="1280" height="720" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-revealjs-3.png){group="revealjs" fig-alt="A slide with a light green span and a crimson heading." width="1280" height="720" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=3}
+
+![One attribute, four values](assets/gallery/prism-typst-1.png){group="typst" fig-alt="A Typst page where the paragraph is blue." width="641" height="910" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-typst-2.png){group="typst" fig-alt="A Typst page where the paragraph keeps the plain body colour because no Typst value is named." width="641" height="910" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-typst-3.png){group="typst" fig-alt="A Typst page with an orange span, where the heading keeps its default style." width="641" height="910" loading="lazy"}
+
+:::
+
+## Word
+
+::: {layout-ncol=3}
+
+![One attribute, four values](assets/gallery/prism-docx-1.png){group="docx" fig-alt="A Word page where the paragraph uses the Subtitle style." width="935" height="1210" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-docx-2.png){group="docx" fig-alt="A Word page where the paragraph uses the Block Text style." width="935" height="1210" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-docx-3.png){group="docx" fig-alt="A Word page with the span in the blue underlined Hyperlink style." width="935" height="1210" loading="lazy"}
 
 :::
 

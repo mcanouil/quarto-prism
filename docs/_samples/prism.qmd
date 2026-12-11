@@ -1,0 +1,67 @@
+---
+title: "One source, four outputs"
+subtitle: "Prism picks the attributes of the format it renders."
+format:
+  html:
+    output-file: prism-html
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+    format-links: false
+    toc: false
+  revealjs:
+    output-file: prism-revealjs
+    theme: [default]
+    slide-number: false
+  typst:
+    output-file: prism-typst
+    papersize: a5
+    margin:
+      x: 1.8cm
+      y: 1.8cm
+  docx:
+    output-file: prism-docx
+    toc: false
+---
+
+## One source
+
+::: {#exact}
+
+::: {html:style="color: firebrick; font-weight: bold;" revealjs:style="color: deepskyblue; font-weight: bold;" typst:text:fill="blue" docx:custom-style="Subtitle"}
+One paragraph, four attributes.
+Each format keeps its own.
+:::
+
+:::
+
+{{< pagebreak >}}
+
+## Defaults and aliases
+
+::: {#fallback}
+
+::: {default:style="color: grey;" html:style="color: rebeccapurple;" docx:custom-style="Block Text"}
+Rebecca purple in HTML, grey in the formats that name no value.
+:::
+
+::: {slide:style="font-size: 1.6em; color: teal;" default:style="color: grey;"}
+Larger and teal on every slide format, grey everywhere else.
+:::
+
+:::
+
+{{< pagebreak >}}
+
+## Other elements
+
+::: {#elements}
+
+[An inline span]{html:style="background: gold;" revealjs:style="background: lightgreen;" typst:text:fill="orange" docx:custom-style="Hyperlink"} and a heading.
+
+### A heading {html:style="color: teal;" revealjs:style="color: crimson;" typst:text:fill="purple"}
+
+Text under the heading.
+
+:::
