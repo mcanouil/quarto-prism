@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -62,6 +63,61 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 
 :::
 
+## See it in each format
+
+One source file carries a format-prefixed attribute on each block, and the same file is rendered four times.
+Each output keeps only the attribute written for its own format, so the colours differ.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=2}
+
+![Light scheme](assets/gallery/prism-html-light.png){group="html" fig-alt="The HTML page in the light scheme: a bold firebrick paragraph, a rebecca purple paragraph, a grey one, a span on a gold background and a teal heading over teal text." width="900" height="680" loading="lazy"}
+
+![Dark scheme](assets/gallery/prism-html-dark.png){group="html" fig-alt="The same HTML page in the dark scheme, where each element keeps the colour of its html: attribute." width="900" height="680" loading="lazy"}
+
+:::
+
+## Reveal.js
+
+::: {layout-ncol=3}
+
+![One attribute, four values](assets/gallery/prism-revealjs-1.png){group="revealjs" fig-alt="A slide headed One source, where the paragraph is bold and deep sky blue." width="1280" height="720" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-revealjs-2.png){group="revealjs" fig-alt="A slide where the first paragraph is grey from its default value, and the second is larger and teal through the slide alias." width="1280" height="720" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-revealjs-3.png){group="revealjs" fig-alt="A slide with a span on a light green background and a crimson heading." width="1280" height="720" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=1}
+
+![One attribute, four values](assets/gallery/prism-typst-1.png){group="typst" fig-alt="The top of a Typst page, under the document title, where the paragraph is blue." width="641" height="296" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-typst-2.png){group="typst" fig-alt="Part of a Typst page where both paragraphs are grey, from their default values, because neither names a Typst value." width="641" height="124" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-typst-3.png){group="typst" fig-alt="Part of a Typst page with an orange span, where the heading keeps its default black." width="641" height="154" loading="lazy"}
+
+:::
+
+## Word
+
+::: {layout-ncol=1}
+
+![One attribute, four values](assets/gallery/prism-docx-1.png){group="docx" fig-alt="The top of a Word page, under the document title, where the paragraph uses the letter-spaced Subtitle style." width="935" height="221" loading="lazy"}
+
+![Defaults and aliases](assets/gallery/prism-docx-2.png){group="docx" fig-alt="Part of a Word page where the first paragraph uses the indented Block Text style and the second, with no Word value, stays plain." width="935" height="136" loading="lazy"}
+
+![Span and heading](assets/gallery/prism-docx-3.png){group="docx" fig-alt="Part of a Word page with the span in the blue Hyperlink style, where the heading keeps its default style." width="935" height="181" loading="lazy"}
+
+:::
+
+:::
+
 A paragraph that needs one size on a slide and another on a page usually ends up written twice, once inside each `content-visible` block, and the two copies drift.
 
 `prism` keeps one copy.
@@ -106,7 +162,7 @@ See [the reference](reference.qmd#which-prefix-matches-which-format).
 This site is HTML, so every `html:` prefix on it resolves.
 The [Typst preview](preview.pdf) is the same site rendered to another format, where the `typst:` prefixes resolve instead and the `html:` ones are dropped.
 
-![](preview.pdf){.embed-art loading="lazy" title="The same source resolved for Typst"}
+![](preview.pdf){.embed-art fig-alt="The Typst preview of this site, a PDF where each typst: prefix has resolved and each html: prefix is dropped." loading="lazy" title="The same source resolved for Typst"}
 
 See the [Reference](reference.qmd) for the precedence rules, and the [Examples](examples.qmd) for each of them resolved.
 
