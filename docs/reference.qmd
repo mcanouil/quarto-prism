@@ -63,6 +63,7 @@ On a span only `typst:text:<property>` is read, wrapping the content in `#text(â
 Those reach the writer untouched, so the two namespaces coexist on one element.
 
 The writer reads nothing on a code block or a heading, and no single-level key on a span, so prism promotes those as it always has.
+To colour a heading in Typst, wrap its text in a span: `### [Title]{typst:text:fill="purple"}`.
 The [Typst property output](https://pandoc.org/typst-property-output.html) reference is the authority on what it reads.
 
 Any other `typst:` key is prism's, because the writer splices it into `#block()` unvalidated and Typst then rejects it: `typst:style` on its own fails the render with `unexpected argument: style`.
