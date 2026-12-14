@@ -60,7 +60,7 @@ Larger and teal on every slide format, grey everywhere else.
 
 [An inline span]{html:style="background: gold; color: black;" revealjs:style="background: lightgreen;" typst:text:fill="orange" docx:custom-style="Hyperlink"} and a heading.
 
-### A heading {html:style="color: teal;" revealjs:style="color: crimson;" typst:text:fill="purple"}
+### [A heading]{typst:text:fill="purple"} {html:style="color: teal;" revealjs:style="color: crimson;"}
 
 Text under the heading.
 
