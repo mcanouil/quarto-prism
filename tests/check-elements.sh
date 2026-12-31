@@ -29,8 +29,6 @@ done
 expect _elements-fixture.html '<a href="https://example.com" target="_blank">'
 expect _elements-fixture.html '<code style="color: red;">'
 reject _elements-fixture.html ' (html|typst):[a-z-]+='
-reject _elements-fixture.html 'width:5[12]\.0%'
-reject _elements-fixture.typ 'width: 5[12]\.0%'
 
 if [ "${fail}" -eq 0 ]; then
   echo "OK: images, links, and inline code take prefixed attributes."

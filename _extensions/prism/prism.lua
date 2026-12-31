@@ -233,9 +233,12 @@ local function match_prefix(prefix)
   return nil
 end
 
+--- The elements whose attributes the filter reads.
+--- @alias PrismElement pandoc.Div|pandoc.Span|pandoc.CodeBlock|pandoc.Header|pandoc.Image|pandoc.Link|pandoc.Code
+
 --- Describe an element for warning messages: prefer the id, then the first
 --- class, then the element tag.
---- @param el pandoc.Div|pandoc.Span|pandoc.CodeBlock|pandoc.Header|pandoc.Image|pandoc.Link|pandoc.Code
+--- @param el PrismElement
 --- @return string
 local function describe_element(el)
   if el.identifier and el.identifier ~= '' then
@@ -248,8 +251,8 @@ local function describe_element(el)
 end
 
 --- Rewrite the `attributes` table of an element by resolving format prefixes.
---- @param el pandoc.Div|pandoc.Span|pandoc.CodeBlock|pandoc.Header|pandoc.Image|pandoc.Link|pandoc.Code The element to process.
---- @return pandoc.Div|pandoc.Span|pandoc.CodeBlock|pandoc.Header|pandoc.Image|pandoc.Link|pandoc.Code|nil
+--- @param el PrismElement The element to process.
+--- @return PrismElement|nil
 local function process(el)
   if #el.attributes == 0 then
     return nil
