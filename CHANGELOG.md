@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Read prefixed attributes on images, links, and inline code, which previously kept their prefix. (#45)
+
 ## 0.7.0 (2026-12-02)
 
 - feat: Add the `enabled` switch to turn the extension off on a page. (#40)

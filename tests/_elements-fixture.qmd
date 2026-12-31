@@ -1,0 +1,27 @@
+---
+title: "elements fixture"
+format:
+  html: default
+  typst:
+    keep-typ: true
+filters:
+  - prism
+---
+
+Inline ![](_elements-image.svg){html:width="11%" typst:width="91%"} image.
+
+Inline override ![](_elements-image.svg){width="51%" html:width="12%" typst:width="92%"} image.
+
+Inline unprefixed ![](_elements-image.svg){width="31%"} image.
+
+![Caption](_elements-image.svg){html:width="13%" typst:width="93%"}
+
+![Cross-referenced](_elements-image.svg){#fig-prefixed html:width="14%" typst:width="94%"}
+
+![Override](_elements-image.svg){#fig-override width="52%" html:width="15%" typst:width="95%"}
+
+![Unprefixed](_elements-image.svg){#fig-unprefixed width="32%"}
+
+A [link](https://example.com){html:target="_blank"} and `code`{html:style="color: red;"}.
+
+See @fig-prefixed, @fig-override, and @fig-unprefixed.

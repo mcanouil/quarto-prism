@@ -26,7 +26,7 @@ An attribute key is `format:name`, and its value is used as `name` when `format`
 
 : The attribute forms. {.striped .hover tbl-colwidths="[28,72]"}
 
-It applies to divs, spans, headings, and code blocks.
+It applies to divs, spans, headings, code blocks, images, links, and inline code.
 
 ## Which prefix matches which format
 
@@ -130,5 +130,6 @@ That is deliberate, since a format of that name would resolve it later, but it a
 
 - The prefix must match the target format name or its base format exactly; there is no partial matching. A built-in format is its own base format, so `html:` never matches `revealjs`.
 - `slide` is the only group alias.
+- An attribute on the caption of a cross-referenced table, as in `: Caption {#tbl-a html:data-y="1"}`, is not read and keeps its prefix.
 - An unknown prefix is indistinguishable from an inactive format, which is why `warn-on-drop` exists.
 - On a div, a `typst:` key naming a `block()` parameter belongs to Pandoc, so `typst:width` sets a block width rather than promoting a `width` attribute. There is no way to promote it instead, and none is needed: the writer drops a plain attribute, so a promoted `width` would reach no consumer.
