@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer makes Quarto 2 end with an error. Both versions of Quarto now show a warning and write the page. (#46)
 - fix: Read prefixed attributes on images, links, and inline code, which previously kept their prefix. (#45)
 
 ## 0.7.0 (2026-12-02)
