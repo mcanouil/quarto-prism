@@ -1,6 +1,6 @@
 # Prism Extension for Quarto
 
-A Quarto filter for **conditional attributes**: attach format-specific attributes to a single Div, Span, CodeBlock, or Heading and have each format pick its own.
+A Quarto filter for **conditional attributes**: attach format-specific attributes to a single Div, Span, CodeBlock, Heading, image, link, or inline code and have each format pick its own.
 
 Style a paragraph one way in HTML, another in revealjs, another in Typst, all without duplicating the prose or the code under separate `content-visible` blocks.
 
